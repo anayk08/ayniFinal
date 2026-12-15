@@ -10,3 +10,7 @@ Running log of every work session. Feeds the article and demo video.
 - Cost so far: $0
 - Proof captured: none yet
 - Next: Connect the PC, run `aws sts get-caller-identity` and `aws amplifygen3 help`, then find and install the Amplify skill.
+- Update (same session): Built `core/`, the deterministic fairness engine, before any AWS work since it has no cloud dependency. 17 unit tests pass (`cd core && npm test`).
+  - Decision: the "second hangout favors Maya" money shot is now a unit test, so the demo's key claim is checked in code.
+  - Decision: the LLM explanation can only use numbers we computed; anything else falls back to a template (`explain.ts`).
+  - AHA: Reproducing the money shot required fresh-pick numbers where the "drivers" spot wins narrowly. With Maya's +20 min burden (weight 1.33), her 25 min counts as 33, which flips the pick to the "VTA-friendly" spot. The ledger nudges close calls and doesn't override big differences.
