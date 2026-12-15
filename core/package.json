@@ -1,0 +1,16 @@
+{
+  "name": "@ayni/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic fairness scoring and ledger math for Ayni",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
