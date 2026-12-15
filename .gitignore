@@ -1,0 +1,22 @@
+# secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+amplify_outputs*.json
+
+# deps / build
+node_modules/
+dist/
+build/
+.next/
+.amplify/
+coverage/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
